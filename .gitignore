@@ -1,0 +1,9 @@
+# Gesla in ključi - nikoli na GitHub
+[Gg]esla*
+[Gg]lesa*
+*.pem
+*.key
+.env
+
+# Sistemske datoteke macOS
+.DS_Store
